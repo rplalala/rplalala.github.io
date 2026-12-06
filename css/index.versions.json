@@ -21,7 +21,11 @@
     {
       "number": 5,
       "sha256": "b0483fe01aea84260143d1733e6b294d9131b35a0317951241a186975ccfd5f8"
+    },
+    {
+      "number": 6,
+      "sha256": "108ad6622332ac0c46d0f475c245c5cd58a35c2299bcdcd3981cbfa0cc04dedf"
     }
   ],
-  "current": 5
+  "current": 6
 }
